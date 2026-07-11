@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Arquivos de log
+nohup.out
+*.log
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
