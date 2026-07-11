@@ -16,6 +16,9 @@ Criação do diagrama da arquitetura utilizando **Mermaid** para representar vis
 - Object Storage
 - CDN
 
+O diagrama abaixo apresenta a arquitetura proposta para o e-commerce na Magalu Cloud.
+
+![Arquitetura do E-commerce](./diagrams/Magalu-Cloud-diagrama-e-commerce.png)
 ---
 
 ##  Fase 2 — Fundações de Rede (VPC e Sub-redes)
