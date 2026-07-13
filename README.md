@@ -55,7 +55,7 @@ Sua solução deverá atender obrigatoriamente aos seguintes critérios:
 
 ✅ O Firewall deverá permitir apenas os acessos necessários.
 
-## **1\. Diagrama da Arquitetura (20 pontos)**
+## **1\. Diagrama da Arquitetura**
 
 Elabore um diagrama representando toda a solução.
 
@@ -125,7 +125,7 @@ Responda, com suas próprias palavras, às seguintes questões:
 
 ## **1\. Diagrama da Arquitetura (Mermaid)**
 
-![][image1]
+![][c:\Users\Junior\Downloads\magalu_movetech\arquiteturae-commerce\Magalu-Cloud-diagrama-e-commerce.png]
 
 ### **Relatório de Arquitetura DevSecOps: Infraestrutura MoveTech E-commerce**
 
