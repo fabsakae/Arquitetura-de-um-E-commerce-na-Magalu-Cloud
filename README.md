@@ -1,28 +1,9 @@
 # **Arquitetura de um E-commerce na Magalu Cloud**
 
-**Objetivo**  
-Você foi contratado como Engenheiro de Cloud da empresa MoveTech, responsável pela implantação da infraestrutura de um novo e-commerce.
-
-A equipe de desenvolvimento concluiu a arquitetura lógica da solução e definiu os requisitos de infraestrutura. Sua responsabilidade é projetar e provisionar os recursos necessários utilizando exclusivamente os serviços da Magalu Cloud, aplicando boas práticas de arquitetura, segurança e organização.
-
-Nesta atividade não será necessário desenvolver ou implantar a aplicação. O foco é demonstrar domínio dos serviços da plataforma e justificar tecnicamente as decisões adotadas.
-
-**Cenário**  
-A empresa MoveTech lançará uma plataforma de vendas online.  
-A solução deverá atender aos seguintes requisitos:
-
-* Os usuários acessarão o sistema através de um endereço público.  
-* O acesso deverá ser protegido por regras de Firewall.  
-* A aplicação deverá ser executada em uma máquina virtual (Compute).  
-* O banco de dados deverá utilizar o serviço DBaaS.  
-* O banco de dados não poderá ficar exposto à Internet.  
-* As imagens dos produtos deverão ser armazenadas em Object Storage.  
-* O acesso às imagens deverá utilizar CDN.  
-* Informações sensíveis deverão ser armazenadas utilizando variáveis de ambiente.
 
 ## **1\. Diagrama da Arquitetura (Mermaid)**
 
-![Texto Alternativo da Imagem](c:\Users\Junior\Downloads\magalu_movetech\arquiteturae-commerce\Magalu-Cloud-diagrama-e-commerce.png)
+![Texto Alternativo da Imagem](C:\Users\Junior\Downloads\magalu_movetech\arquiteturae-commerce)
 
 ### **Relatório de Arquitetura DevSecOps: Infraestrutura MoveTech E-commerce**
 
